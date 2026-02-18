@@ -1,0 +1,21 @@
+
+{
+  "short_name": "Red Card",
+  "name": "Red Card PlayStation Shop",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1627850604058-52e40de1b847?q=80&w=192&h=192&auto=format&fit=crop",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1627850604058-52e40de1b847?q=80&w=512&h=512&auto=format&fit=crop",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#dc2626",
+  "background_color": "#050505"
+}
